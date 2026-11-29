@@ -147,6 +147,36 @@ namespace Server.MirForms.Scripts
             RefreshPalette();
         }
 
+        private void NewFile()
+        {
+            string selected = _files.SelectedNode?.Tag as string;
+            using var dialog = new SaveFileDialog
+            {
+                Title = GameLanguage.Get("New"),
+                InitialDirectory = selected == null ? Path.GetFullPath(Settings.EnvirPath)
+                    : Directory.Exists(selected) ? selected : Path.GetDirectoryName(selected),
+                Filter = "*.txt|*.txt",
+                DefaultExt = "txt",
+                RestoreDirectory = true,
+                OverwritePrompt = false,
+            };
+            if (dialog.ShowDialog(this) != DialogResult.OK || !ConfirmDiscard()) return;
+            try
+            {
+                string path = dialog.FileName;
+                if (!string.Equals(Path.GetExtension(path), ".txt", StringComparison.OrdinalIgnoreCase)) path += ".txt";
+                using (new FileStream(path, FileMode.CreateNew, FileAccess.Write, FileShare.None)) { }
+                LoadFileTree();
+                OpenFile(path);
+                _editor.Focus();
+            }
+            catch (Exception exception)
+            {
+                MessageBox.Show(this, exception.Message, GameLanguage.Get("Script Editor"),
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
         private void OpenSelectedFile()
         {
             if (!(_files.SelectedNode?.Tag is string path) || !File.Exists(path) || !ConfirmDiscard()) return;

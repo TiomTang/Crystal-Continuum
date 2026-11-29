@@ -105,6 +105,7 @@ namespace Server.MirForms.Scripts
         {
             var toolbar = new ToolStrip { GripStyle = ToolStripGripStyle.Hidden };
 
+            toolbar.Items.Add(Button(GameLanguage.Get("New"), (s, e) => NewFile()));
             toolbar.Items.Add(Button(GameLanguage.Get("Open"), (s, e) => OpenSelectedFile()));
             toolbar.Items.Add(Button(GameLanguage.Get("Save"), (s, e) => SaveFile()));
             toolbar.Items.Add(new ToolStripSeparator());
