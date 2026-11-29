@@ -21,6 +21,7 @@
       "MiningDetailForm",
       "MiningInfoForm",
       "MonsterBindingForm",
+      "MonsterRarityForm",
       "MonsterInfoForm",
       "MonsterInfoFormNew",
       "MonsterTunerForm",
@@ -16628,5 +16629,65 @@
   "Level": {
     "Source": "Level",
     "Text": "等级"
+  },
+  "Monster Rarity": {
+    "Source": "Monster Rarity",
+    "Text": "怪物稀有度"
+  },
+  "Enable monster rarity": {
+    "Source": "Enable monster rarity",
+    "Text": "启用怪物稀有度"
+  },
+  "Setting": {
+    "Source": "Setting",
+    "Text": "设置项"
+  },
+  "Uncommon": {
+    "Source": "Uncommon",
+    "Text": "非凡"
+  },
+  "Elite": {
+    "Source": "Elite",
+    "Text": "精英"
+  },
+  "Spawn chance (%)": {
+    "Source": "Spawn chance (%)",
+    "Text": "生成概率（%）"
+  },
+  "HP multiplier": {
+    "Source": "HP multiplier",
+    "Text": "生命倍率"
+  },
+  "Defense multiplier": {
+    "Source": "Defense multiplier",
+    "Text": "防御倍率"
+  },
+  "Damage multiplier": {
+    "Source": "Damage multiplier",
+    "Text": "伤害倍率"
+  },
+  "Experience multiplier": {
+    "Source": "Experience multiplier",
+    "Text": "经验倍率"
+  },
+  "Gold amount multiplier": {
+    "Source": "Gold amount multiplier",
+    "Text": "金币数量倍率"
+  },
+  "Item drop bonus (%)": {
+    "Source": "Item drop bonus (%)",
+    "Text": "物品掉落加成（%）"
+  },
+  "Gold drop bonus (%)": {
+    "Source": "Gold drop bonus (%)",
+    "Text": "金币掉落加成（%）"
+  },
+  "Enter a valid number. Spawn chances must be between 0 and 100, multipliers nonnegative, and drop bonuses whole numbers.": {
+    "Source": "Enter a valid number. Spawn chances must be between 0 and 100, multipliers nonnegative, and drop bonuses whole numbers.",
+    "Text": "请输入有效数字。生成概率须在 0 到 100 之间，倍率不能为负，掉落加成须为整数。"
+  },
+  "ui.SMain.MainMenu.configToolStripMenuItem1.monsterRarityToolStripMenuItem": {
+    "Source": "Monster Rarity",
+    "Text": "怪物稀有度"
   }
 }

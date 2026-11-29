@@ -102,6 +102,7 @@ namespace Server
             petSummonToolStripMenuItem = new ToolStripMenuItem();
             petTameToolStripMenuItem = new ToolStripMenuItem();
             monsterBindingsToolStripMenuItem = new ToolStripMenuItem();
+            monsterRarityToolStripMenuItem = new ToolStripMenuItem();
             systemToolStripMenuItem = new ToolStripMenuItem();
             dragonSystemToolStripMenuItem = new ToolStripMenuItem();
             miningToolStripMenuItem = new ToolStripMenuItem();
@@ -626,7 +627,7 @@ namespace Server
             // 
             // configToolStripMenuItem1
             // 
-            configToolStripMenuItem1.DropDownItems.AddRange(new ToolStripItem[] { serverToolStripMenuItem, balanceToolStripMenuItem, petSummonToolStripMenuItem, petTameToolStripMenuItem, monsterBindingsToolStripMenuItem, systemToolStripMenuItem, monsterTunerToolStripMenuItem, dropBuilderToolStripMenuItem });
+            configToolStripMenuItem1.DropDownItems.AddRange(new ToolStripItem[] { serverToolStripMenuItem, balanceToolStripMenuItem, petSummonToolStripMenuItem, petTameToolStripMenuItem, monsterBindingsToolStripMenuItem, monsterRarityToolStripMenuItem, systemToolStripMenuItem, monsterTunerToolStripMenuItem, dropBuilderToolStripMenuItem });
             configToolStripMenuItem1.Name = "configToolStripMenuItem1";
             configToolStripMenuItem1.Size = new Size(55, 20);
             configToolStripMenuItem1.Text = "Config";
@@ -665,6 +666,12 @@ namespace Server
             monsterBindingsToolStripMenuItem.Size = new Size(152, 22);
             monsterBindingsToolStripMenuItem.Text = "Monster Bindings";
             monsterBindingsToolStripMenuItem.Click += monsterBindingsToolStripMenuItem_Click;
+            //
+            // monsterRarityToolStripMenuItem
+            monsterRarityToolStripMenuItem.Name = "monsterRarityToolStripMenuItem";
+            monsterRarityToolStripMenuItem.Size = new Size(152, 22);
+            monsterRarityToolStripMenuItem.Text = "Monster Rarity";
+            monsterRarityToolStripMenuItem.Click += monsterRarityToolStripMenuItem_Click;
             // 
             // systemToolStripMenuItem
             // 
@@ -892,6 +899,7 @@ namespace Server
         private ToolStripMenuItem petSummonToolStripMenuItem;
         private ToolStripMenuItem petTameToolStripMenuItem;
         private ToolStripMenuItem monsterBindingsToolStripMenuItem;
+        private ToolStripMenuItem monsterRarityToolStripMenuItem;
         private ToolStripMenuItem systemToolStripMenuItem;
         private ToolStripMenuItem dragonSystemToolStripMenuItem;
         private ToolStripMenuItem guildsToolStripMenuItem;

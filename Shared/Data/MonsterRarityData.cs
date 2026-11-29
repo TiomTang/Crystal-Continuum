@@ -17,7 +17,7 @@ public struct MonsterRarityProfile
 public static class MonsterRarityData
 {
     private static bool Enabled = true;
-    private static readonly Dictionary<MonsterType, MonsterRarityProfile> Profiles = new()
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<MonsterType, MonsterRarityProfile> Profiles = new()
     {
         [MonsterType.Normal] = new MonsterRarityProfile
         {

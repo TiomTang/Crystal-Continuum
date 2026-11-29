@@ -537,6 +537,12 @@ namespace Server
             form.ShowDialog();
         }
 
+        private void monsterRarityToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            using var form = new MonsterRarityForm();
+            form.ShowDialog(this);
+        }
+
         private void monsterBindingsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             MonsterBindingForm form = new MonsterBindingForm();
